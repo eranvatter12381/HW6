@@ -1,0 +1,22 @@
+[project]
+name = "hw6"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Eran Vatter", email = "eran.vatter@s.afeka.ac.il" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "sympy>=1.14.0",
+]
+
+[project.scripts]
+hw6 = "hw6:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
